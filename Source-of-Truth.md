@@ -1,0 +1,1 @@
+Listing of the facts as they are set in stone, so all involved in planning can stay on the same page.
